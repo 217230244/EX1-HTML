@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crayon Shinchan</title>
+   
+    <style>
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', serif;
+        }
+        body {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+       
+        .top-nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 80px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        .top-nav a {
+            font-size: 48px;
+            color: #400080; 
+            text-decoration: underline;
+        }
+      
+        .top-nav a:last-child {
+            color: #0000EE;
+        }
+       
+        .header-container {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin: 20px 0;
+        }
+        .banner-img {
+            flex: 0 0 75%;
+            max-width: 75%;
+            height: auto;
+        }
+        .title-img {
+            flex: 0 0 23%;
+            max-width: 23%;
+            height: auto;
+        }
+       
+        .characters-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2%;
+            margin: 30px 0;
+        }
+        .character-card {
+            flex: 0 0 32%;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .character-card img {
+            max-width: 160px;
+            height: auto;
+            margin: 15px 0;
+        }
+      
+        section {
+            margin: 60px 0;
+            scroll-margin-top: 20px; 
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 24px;
+        }
+        h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        video {
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        /* 表单样式 */
+        form {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 18px;
+        }
+        .form-group {
+            margin: 18px 0;
+        }
+        
+        .character-select {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 28px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        .character-select select {
+            padding: 8px 15px;
+            font-size: 28px;
+            border: 2px solid #ccc;
+            border-radius: 4px;
+            min-width: 300px;
+            background-color: #fff;
+        }
+        textarea, input[type="text"], input[type="email"], input[type="date"] {
+            width: 100%;
+            padding: 8px;
+            margin-top: 8px;
+            font-size: 16px;
+        }
+        button {
+            padding: 10px 30px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+       
+        footer {
+            margin: 50px 0 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        
+        <div class="header-container">
+            
+            <img src="assets/shin-chan-banner.jpg" alt="Crayon Shinchan Banner" class="banner-img">
+           
+            <img src="assets/naughtiest-son.jpg" alt="CRAYON SHINCHAN THE NAUGHTIEST Boy In Town" class="title-img">
+        </div>
+
+        
+        <nav class="top-nav">
+            <a href="#game-intro">Shinchan: Shiro and the Coal Town Game</a>
+            <a href="#characters">Characters</a>
+            <a href="#survey">Who's your favorite?</a>
+        </nav>
+    </header>
+
+    
+    <main>
+       
+        <section id="game-intro">
+            <h2>Shinchan: Shiro and the Coal Town Game</h2>
+            <p style="text-align: center; font-size: 18px;">(Available on: Nintendo Switch and Windows PC)</p>
+            
+            <video controls width="100%">
+                <source src="assets/shinchan-and-the-coal-town.mp4" type="video/mp4">
+                
+            </video>
+        </section>
+
+        
+        <section id="characters">
+            <h2>The Characters</h2>
+            <div class="characters-grid">
+               
+                <article class="character-card">
+                    <h3>Shinnosuke Nohara (Shinchan)</h3>
+                    <img src="assets/character-shinchan.png" alt="Shinnosuke Nohara">
+                    <p>The mischievous 5-year-old protagonist known for his hilarious antics and love of choco chips.</p>
+                </article>
+
+               
+                <article class="character-card">
+                    <h3>Misae Nohara (Mom)</h3>
+                    <img src="assets/character-misae.webp" alt="Misae Nohara">
+                    <p>Shinchan’s short-tempered but loving mother, always trying to keep him in line.</p>
+                </article>
+
+                
+                <article class="character-card">
+                    <h3>Hiroshi Nohara (Dad)</h3>
+                    <img src="assets/character-hiroshi.webp" alt="Hiroshi Nohara">
+                    <p>The laid-back father who works at a company and enjoys his evening beer.</p>
+                </article>
+
+                
+                <article class="character-card">
+                    <h3>Himawari (Sister)</h3>
+                    <img src="assets/character-himawari.png" alt="Himawari">
+                    <p>The youngest of the Noharas. Loves shiny objects and brandname goods. Smiles sideways, like Shinchan.</p>
+                </article>
+
+               
+                <article class="character-card">
+                    <h3>Yukino Nohara (Shiro)</h3>
+                    <img src="assets/character-shiro.png" alt="Yukino Nohara (Shiro)">
+                    <p>The family dog - small, fluffy, and sometimes the most sensible member of the household.</p>
+                </article>
+
+                
+                <article class="character-card">
+                    <h3>Toru Kazama</h3>
+                    <img src="assets/character-toru-kazama.webp" alt="Toru Kazama">
+                    <p>The smart and responsible friend of Shinchan, often the voice of reason in the group.</p>
+                </article>
+            </div>
+        </section>
+
+        
+        <section id="survey">
+            <h2>Who's your favorite?</h2>
+            <form id="favorite-form">
+                
+                <div class="character-select">
+                    <label for="favorite-character">Who's your favorite character?</label>
+                    <select id="favorite-character" name="favorite-character">
+                        <option value="shinchan" selected>Shinchan</option>
+                        <option value="misae">Misae Nohara (Mom)</option>
+                        <option value="hiroshi">Hiroshi Nohara (Dad)</option>
+                        <option value="himawari">Himawari (Sister)</option>
+                        <option value="shiro">Yukino Nohara (Shiro)</option>
+                        <option value="kazama">Toru Kazama</option>
+                    </select>
+                </div>
+
+              
+                <div class="form-group">
+                    <p>Character not in the list? Write their name below:</p>
+                    <label for="other-character">Your other favourite character:</label>
+                    <input type="text" id="other-character" name="other-character" placeholder="Enter character name">
+                </div>
+
+                
+                <div class="form-group">
+                    <label for="reason">Why do you like this character?</label>
+                    <br>
+                    <textarea id="reason" name="reason" rows="3" placeholder="State your reasons in a couple of lines..."></textarea>
+                </div>
+
+                
+                <h3>Tell us a bit more about yourself</h3>
+                
+                <div class="form-group">
+                    <label for="username">Your Name:</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your name">
+                </div>
+
+                
+                <div class="form-group">
+                    <label>Your Gender:</label>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="birth">Your Date of Birth:</label>
+                    <input type="text" id="birth" name="birth" placeholder="dd.mm.yyyy">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email">
+                </div>
+
+                
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    
+    <footer>
+        <p>? 2025 Programming4</p>
+        <p>Get in touch with us: <a href="mailto:shinchan-lovers@justlearninghtml.com">shinchan-lovers@justlearninghtml.com</a></p>
+    </footer>
+</body>
+</html>
